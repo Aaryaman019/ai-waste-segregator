@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+my_dataset/
+objects_log.csv
+runs/
+yolo26n.pt
+firmware/test/fwtest
+firmware/test/fwtest.exe
+.vscode/
